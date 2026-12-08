@@ -9,15 +9,16 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Problems%20Solved-2-2EC866?style=flat-square" alt="Problems Solved">
+  <img src="https://img.shields.io/badge/Problems%20Solved-3-2EC866?style=flat-square" alt="Problems Solved">
   <img src="https://img.shields.io/badge/Language-Java-ED8B00?style=flat-square" alt="Language">
-  <img src="https://img.shields.io/badge/Latest%20Update-Dec%203%2C%202026-2EC866?style=flat-square" alt="Latest Update">
+  <img src="https://img.shields.io/badge/Latest%20Update-Dec%208%2C%202026-2EC866?style=flat-square" alt="Latest Update">
 </p>
 
 ---
 
 - [Java](#java)
 - [Algorithms](#algorithms)
+- [Data Structures](#data-structures)
 
 ---
 
@@ -35,11 +36,21 @@
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
 | Strings | [Strong Password](https://www.hackerrank.com/challenges/strong-password) | [Solution.java](./Algorithms/Strings/Strong%20Password/Solution.java) | $O(n)$ | $O(1)$ | ![Easy][Easy] | 15 |
 
+---
+
+## Data Structures ![][DataStructuresSolved] ![][DataStructuresPoints]
+
+| Subdomain | Challenge | Solution | Time | Space | Difficulty | Points |
+| :---: | :--- | :---: | :---: | :---: | :---: | :---: |
+| Arrays | [Left Rotation](https://www.hackerrank.com/challenges/array-left-rotation) | [Solution.java](./Data%20Structures/Arrays/Left%20Rotation/Solution.java) | $O(n)$ | $O(1)$ | ![Easy][Easy] | 20 |
+
 <!-- Badge Definitions -->
 [JavaSolved]: https://img.shields.io/badge/Solved-1-2EC866?style=flat-square
 [JavaPoints]: https://img.shields.io/badge/Points-15-blue?style=flat-square
 [AlgorithmsSolved]: https://img.shields.io/badge/Solved-1-2EC866?style=flat-square
 [AlgorithmsPoints]: https://img.shields.io/badge/Points-15-blue?style=flat-square
+[DataStructuresSolved]: https://img.shields.io/badge/Solved-1-2EC866?style=flat-square
+[DataStructuresPoints]: https://img.shields.io/badge/Points-20-blue?style=flat-square
 
 [Easy]: https://img.shields.io/badge/Easy-2EC866?style=flat-square
 [Medium]: https://img.shields.io/badge/Medium-FFA116?style=flat-square
