@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Problems%20Solved-5-2EC866?style=flat-square" alt="Problems Solved">
+  <img src="https://img.shields.io/badge/Problems%20Solved-6-2EC866?style=flat-square" alt="Problems Solved">
   <img src="https://img.shields.io/badge/Language-Java-ED8B00?style=flat-square" alt="Language">
   <img src="https://img.shields.io/badge/Latest%20Update-Dec%2012%2C%202026-2EC866?style=flat-square" alt="Latest Update">
 </p>
@@ -37,6 +37,7 @@
 | Subdomain | Challenge | Solution | Time | Space | Difficulty | Points |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
 | Strings | [Strong Password](https://www.hackerrank.com/challenges/strong-password) | [Solution.java](./Algorithms/Strings/Strong%20Password/Solution.java) | $O(n)$ | $O(1)$ | ![Easy][Easy] | 15 |
+| Strings | [Pangrams](https://www.hackerrank.com/challenges/pangrams) | [Solution.java](./Algorithms/Strings/Pangrams/Solution.java) | $O(n)$ | $O(1)$ | ![Easy][Easy] | 20 |
 
 ---
 
@@ -49,8 +50,8 @@
 <!-- Badge Definitions -->
 [JavaSolved]: https://img.shields.io/badge/Solved-3-2EC866?style=flat-square
 [JavaPoints]: https://img.shields.io/badge/Points-50-blue?style=flat-square
-[AlgorithmsSolved]: https://img.shields.io/badge/Solved-1-2EC866?style=flat-square
-[AlgorithmsPoints]: https://img.shields.io/badge/Points-15-blue?style=flat-square
+[AlgorithmsSolved]: https://img.shields.io/badge/Solved-2-2EC866?style=flat-square
+[AlgorithmsPoints]: https://img.shields.io/badge/Points-35-blue?style=flat-square
 [DataStructuresSolved]: https://img.shields.io/badge/Solved-1-2EC866?style=flat-square
 [DataStructuresPoints]: https://img.shields.io/badge/Points-20-blue?style=flat-square
 
