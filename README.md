@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Problems%20Solved-6-2EC866?style=flat-square" alt="Problems Solved">
+  <img src="https://img.shields.io/badge/Problems%20Solved-7-2EC866?style=flat-square" alt="Problems Solved">
   <img src="https://img.shields.io/badge/Language-Java-ED8B00?style=flat-square" alt="Language">
-  <img src="https://img.shields.io/badge/Latest%20Update-Dec%2012%2C%202026-2EC866?style=flat-square" alt="Latest Update">
+  <img src="https://img.shields.io/badge/Latest%20Update-Dec%2013%2C%202026-2EC866?style=flat-square" alt="Latest Update">
 </p>
 
 ---
@@ -45,6 +45,7 @@
 
 | Subdomain | Challenge | Solution | Time | Space | Difficulty | Points |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
+| Arrays | [Arrays - DS](https://www.hackerrank.com/challenges/arrays-ds) | [Solution.java](./Data%20Structures/Arrays/Arrays%20-%20DS/Solution.java) | $O(n)$ | $O(1)$ | ![Easy][Easy] | 10 |
 | Arrays | [Left Rotation](https://www.hackerrank.com/challenges/array-left-rotation) | [Solution.java](./Data%20Structures/Arrays/Left%20Rotation/Solution.java) | $O(n)$ | $O(1)$ | ![Easy][Easy] | 20 |
 
 <!-- Badge Definitions -->
@@ -52,8 +53,8 @@
 [JavaPoints]: https://img.shields.io/badge/Points-50-blue?style=flat-square
 [AlgorithmsSolved]: https://img.shields.io/badge/Solved-2-2EC866?style=flat-square
 [AlgorithmsPoints]: https://img.shields.io/badge/Points-35-blue?style=flat-square
-[DataStructuresSolved]: https://img.shields.io/badge/Solved-1-2EC866?style=flat-square
-[DataStructuresPoints]: https://img.shields.io/badge/Points-20-blue?style=flat-square
+[DataStructuresSolved]: https://img.shields.io/badge/Solved-2-2EC866?style=flat-square
+[DataStructuresPoints]: https://img.shields.io/badge/Points-30-blue?style=flat-square
 
 [Easy]: https://img.shields.io/badge/Easy-2EC866?style=flat-square
 [Medium]: https://img.shields.io/badge/Medium-FFA116?style=flat-square
