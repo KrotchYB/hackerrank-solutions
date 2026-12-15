@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Problems%20Solved-8-2EC866?style=flat-square" alt="Problems Solved">
+  <img src="https://img.shields.io/badge/Problems%20Solved-9-2EC866?style=flat-square" alt="Problems Solved">
   <img src="https://img.shields.io/badge/Language-Java-ED8B00?style=flat-square" alt="Language">
-  <img src="https://img.shields.io/badge/Latest%20Update-Dec%2013%2C%202026-2EC866?style=flat-square" alt="Latest Update">
+  <img src="https://img.shields.io/badge/Latest%20Update-Dec%2015%2C%202026-2EC866?style=flat-square" alt="Latest Update">
 </p>
 
 ---
@@ -27,6 +27,7 @@
 | Subdomain | Challenge | Solution | Time | Space | Difficulty | Points |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
 | Strings | [Java Substring](https://www.hackerrank.com/challenges/java-substring) | [Solution.java](./Java/Strings/Java%20Substring/Solution.java) | $O(k)$ | $O(k)$ | ![Easy][Easy] | 5 |
+| BigNumber | [Java BigDecimal](https://www.hackerrank.com/challenges/java-bigdecimal) | [Solution.java](./Java/BigNumber/Java%20BigDecimal/Solution.java) | $O(d \cdot n \log n)$ | $O(n \cdot d)$ | ![Medium][Medium] | 20 |
 | Data Structures | [Java Stack](https://www.hackerrank.com/challenges/java-stack) | [Solution.java](./Java/Data%20Structures/Java%20Stack/Solution.java) | $O(n)$ | $O(n)$ | ![Medium][Medium] | 20 |
 | Advanced | [Can You Access](https://www.hackerrank.com/challenges/can-you-access) | [Solution.java](./Java/Advanced/Can%20You%20Access/Solution.java) | $O(1)$ | $O(1)$ | ![Medium][Medium] | 15 |
 | Advanced | [Java MD5](https://www.hackerrank.com/challenges/java-md5) | [Solution.java](./Java/Advanced/Java%20MD5/Solution.java) | $O(n)$ | $O(n)$ | ![Medium][Medium] | 30 |
@@ -50,8 +51,8 @@
 | Arrays | [Left Rotation](https://www.hackerrank.com/challenges/array-left-rotation) | [Solution.java](./Data%20Structures/Arrays/Left%20Rotation/Solution.java) | $O(n)$ | $O(1)$ | ![Easy][Easy] | 20 |
 
 <!-- Badge Definitions -->
-[JavaSolved]: https://img.shields.io/badge/Solved-4-2EC866?style=flat-square
-[JavaPoints]: https://img.shields.io/badge/Points-70-blue?style=flat-square
+[JavaSolved]: https://img.shields.io/badge/Solved-5-2EC866?style=flat-square
+[JavaPoints]: https://img.shields.io/badge/Points-90-blue?style=flat-square
 [AlgorithmsSolved]: https://img.shields.io/badge/Solved-2-2EC866?style=flat-square
 [AlgorithmsPoints]: https://img.shields.io/badge/Points-35-blue?style=flat-square
 [DataStructuresSolved]: https://img.shields.io/badge/Solved-2-2EC866?style=flat-square
