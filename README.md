@@ -47,7 +47,7 @@
 
 | Subdomain | Challenge | Solution | Time | Space | Difficulty | Points |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
-| Arrays | [Arrays - DS](https://www.hackerrank.com/challenges/arrays-ds) | [Solution.java](./Data%20Structures/Arrays/Arrays%20-%20DS/Solution.java) | $O(n)$ | $O(1)$ | ![Easy][Easy] | 10 |
+| Arrays | [Arrays - DS](https://www.hackerrank.com/challenges/arrays-ds) | [Solution.java](./Data%20Structures/Arrays/Arrays%20DS/Solution.java) | $O(n)$ | $O(1)$ | ![Easy][Easy] | 10 |
 | Arrays | [Left Rotation](https://www.hackerrank.com/challenges/array-left-rotation) | [Solution.java](./Data%20Structures/Arrays/Left%20Rotation/Solution.java) | $O(n)$ | $O(1)$ | ![Easy][Easy] | 20 |
 
 <!-- Badge Definitions -->
