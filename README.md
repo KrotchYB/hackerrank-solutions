@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Problems%20Solved-11-2EC866?style=flat-square" alt="Problems Solved">
+  <img src="https://img.shields.io/badge/Problems%20Solved-12-2EC866?style=flat-square" alt="Problems Solved">
   <img src="https://img.shields.io/badge/Language-Java-ED8B00?style=flat-square" alt="Language">
   <img src="https://img.shields.io/badge/Latest%20Update-Dec%2021%2C%202026-2EC866?style=flat-square" alt="Latest Update">
 </p>
@@ -29,6 +29,7 @@
 | Strings | [Java Substring](https://www.hackerrank.com/challenges/java-substring) | [Solution.java](./Java/Strings/Java%20Substring/Solution.java) | $O(k)$ | $O(k)$ | ![Easy][Easy] | 5 |
 | BigNumber | [Java BigDecimal](https://www.hackerrank.com/challenges/java-bigdecimal) | [Solution.java](./Java/BigNumber/Java%20BigDecimal/Solution.java) | $O(d \cdot n \log n)$ | $O(n \cdot d)$ | ![Medium][Medium] | 20 |
 | Data Structures | [Java Stack](https://www.hackerrank.com/challenges/java-stack) | [Solution.java](./Java/Data%20Structures/Java%20Stack/Solution.java) | $O(n)$ | $O(n)$ | ![Medium][Medium] | 20 |
+| Data Structures | [Java BitSet](https://www.hackerrank.com/challenges/java-bitset) | [Solution.java](./Java/Data%20Structures/Java%20Bitset/Solution.java) | $O(M \cdot N)$ | $O(N)$ | ![Easy][Easy] | 20 |
 | Advanced | [Can You Access](https://www.hackerrank.com/challenges/can-you-access) | [Solution.java](./Java/Advanced/Can%20You%20Access/Solution.java) | $O(1)$ | $O(1)$ | ![Medium][Medium] | 15 |
 | Advanced | [Java MD5](https://www.hackerrank.com/challenges/java-md5) | [Solution.java](./Java/Advanced/Java%20MD5/Solution.java) | $O(n)$ | $O(n)$ | ![Medium][Medium] | 30 |
 
@@ -53,8 +54,8 @@
 | Trees | [Tree: Postorder Traversal](https://www.hackerrank.com/challenges/tree-postorder-traversal) | [Solution.java](./Data%20Structures/Trees/Postorder%20Traversal/Solution.java) | $O(n)$ | $O(h)$ | ![Easy][Easy] | 10 |
 
 <!-- Badge Definitions -->
-[JavaSolved]: https://img.shields.io/badge/Solved-5-2EC866?style=flat-square
-[JavaPoints]: https://img.shields.io/badge/Points-90-blue?style=flat-square
+[JavaSolved]: https://img.shields.io/badge/Solved-6-2EC866?style=flat-square
+[JavaPoints]: https://img.shields.io/badge/Points-110-blue?style=flat-square
 [AlgorithmsSolved]: https://img.shields.io/badge/Solved-2-2EC866?style=flat-square
 [AlgorithmsPoints]: https://img.shields.io/badge/Points-35-blue?style=flat-square
 [DataStructuresSolved]: https://img.shields.io/badge/Solved-4-2EC866?style=flat-square
