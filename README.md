@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Problems%20Solved-17-2EC866?style=flat-square" alt="Problems Solved">
+  <img src="https://img.shields.io/badge/Problems%20Solved-18-2EC866?style=flat-square" alt="Problems Solved">
   <img src="https://img.shields.io/badge/Language-Java-ED8B00?style=flat-square" alt="Language">
-  <img src="https://img.shields.io/badge/Latest%20Update-Dec%2025%2C%202026-2EC866?style=flat-square" alt="Latest Update">
+  <img src="https://img.shields.io/badge/Latest%20Update-Dec%2029%2C%202026-2EC866?style=flat-square" alt="Latest Update">
 </p>
 
 ---
@@ -28,6 +28,7 @@
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
 | Introduction | [Welcome to Java!](https://www.hackerrank.com/challenges/welcome-to-java) | [Solution.java](./Java/Introduction/Welcome%20to%20Java/Solution.java) | $O(1)$ | $O(1)$ | ![Easy][Easy] | 3 |
 | Introduction | [Java Output Formatting](https://www.hackerrank.com/challenges/java-output-formatting) | [Solution.java](./Java/Introduction/Java%20Output%20Formatting/Solution.java) | $O(n)$ | $O(1)$ | ![Easy][Easy] | 10 |
+| Introduction | [Java Int to String](https://www.hackerrank.com/challenges/java-int-to-string) | [Solution.java](./Java/Introduction/Java%20Int%20to%20String/Solution.java) | $O(1)$ | $O(1)$ | ![Easy][Easy] | 10 |
 | Strings | [Java Substring](https://www.hackerrank.com/challenges/java-substring) | [Solution.java](./Java/Strings/Java%20Substring/Solution.java) | $O(k)$ | $O(k)$ | ![Easy][Easy] | 5 |
 | BigNumber | [Java BigDecimal](https://www.hackerrank.com/challenges/java-bigdecimal) | [Solution.java](./Java/BigNumber/Java%20BigDecimal/Solution.java) | $O(d \cdot n \log n)$ | $O(n \cdot d)$ | ![Medium][Medium] | 20 |
 | Data Structures | [Java Stack](https://www.hackerrank.com/challenges/java-stack) | [Solution.java](./Java/Data%20Structures/Java%20Stack/Solution.java) | $O(n)$ | $O(n)$ | ![Medium][Medium] | 20 |
@@ -59,8 +60,8 @@
 | Trees | [Tree: Postorder Traversal](https://www.hackerrank.com/challenges/tree-postorder-traversal) | [Solution.java](./Data%20Structures/Trees/Postorder%20Traversal/Solution.java) | $O(n)$ | $O(h)$ | ![Easy][Easy] | 10 |
 
 <!-- Badge Definitions -->
-[JavaSolved]: https://img.shields.io/badge/Solved-9-2EC866?style=flat-square
-[JavaPoints]: https://img.shields.io/badge/Points-153-blue?style=flat-square
+[JavaSolved]: https://img.shields.io/badge/Solved-10-2EC866?style=flat-square
+[JavaPoints]: https://img.shields.io/badge/Points-163-blue?style=flat-square
 [AlgorithmsSolved]: https://img.shields.io/badge/Solved-3-2EC866?style=flat-square
 [AlgorithmsPoints]: https://img.shields.io/badge/Points-55-blue?style=flat-square
 [DataStructuresSolved]: https://img.shields.io/badge/Solved-5-2EC866?style=flat-square
