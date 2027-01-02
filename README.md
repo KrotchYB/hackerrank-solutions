@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Problems%20Solved-19-2EC866?style=flat-square" alt="Problems Solved">
+  <img src="https://img.shields.io/badge/Problems%20Solved-20-2EC866?style=flat-square" alt="Problems Solved">
   <img src="https://img.shields.io/badge/Language-Java-ED8B00?style=flat-square" alt="Language">
-  <img src="https://img.shields.io/badge/Latest%20Update-Dec%2030%2C%202026-2EC866?style=flat-square" alt="Latest Update">
+  <img src="https://img.shields.io/badge/Latest%20Update-Jan%202%2C%202027-2EC866?style=flat-square" alt="Latest Update">
 </p>
 
 ---
@@ -59,14 +59,15 @@
 | Arrays | [Sparse Arrays](https://www.hackerrank.com/challenges/sparse-arrays) | [Solution.java](./Data%20Structures/Arrays/Sparse%20Arrays/Solution.java) | $O(n + q)$ | $O(n + q)$ | ![Medium][Medium] | 25 |
 | Trees | [Tree: Preorder Traversal](https://www.hackerrank.com/challenges/tree-preorder-traversal) | [Solution.java](./Data%20Structures/Trees/Preorder%20Traversal/Solution.java) | $O(n)$ | $O(h)$ | ![Easy][Easy] | 10 |
 | Trees | [Tree: Postorder Traversal](https://www.hackerrank.com/challenges/tree-postorder-traversal) | [Solution.java](./Data%20Structures/Trees/Postorder%20Traversal/Solution.java) | $O(n)$ | $O(h)$ | ![Easy][Easy] | 10 |
+| Stacks | [Maximum Element](https://www.hackerrank.com/challenges/maximum-element) | [Solution.java](./Data%20Structures/Stacks/Maximum%20Element/Solution.java) | $O(n)$ | $O(n)$ | ![Easy][Easy] | 20 |
 
 <!-- Badge Definitions -->
 [JavaSolved]: https://img.shields.io/badge/Solved-11-2EC866?style=flat-square
 [JavaPoints]: https://img.shields.io/badge/Points-183-blue?style=flat-square
 [AlgorithmsSolved]: https://img.shields.io/badge/Solved-3-2EC866?style=flat-square
 [AlgorithmsPoints]: https://img.shields.io/badge/Points-55-blue?style=flat-square
-[DataStructuresSolved]: https://img.shields.io/badge/Solved-5-2EC866?style=flat-square
-[DataStructuresPoints]: https://img.shields.io/badge/Points-75-blue?style=flat-square
+[DataStructuresSolved]: https://img.shields.io/badge/Solved-6-2EC866?style=flat-square
+[DataStructuresPoints]: https://img.shields.io/badge/Points-95-blue?style=flat-square
 
 [Easy]: https://img.shields.io/badge/Easy-2EC866?style=flat-square
 [Medium]: https://img.shields.io/badge/Medium-FFA116?style=flat-square
